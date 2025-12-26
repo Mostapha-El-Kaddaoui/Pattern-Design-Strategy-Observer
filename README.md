@@ -1,1 +1,1 @@
-# Pattern-Design-Strategy-Observer
+# Pattern-Design-Observer
